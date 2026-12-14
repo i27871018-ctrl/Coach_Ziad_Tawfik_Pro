@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CoachZiadGym")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2fef20544990ebb0717cde1f76f9a3b182682fa6")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoachZiadGym")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoachZiadGym")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
