@@ -1,0 +1,60 @@
+{
+  "Users": [
+    {
+      "Id": "4edfe0801cfb412a8512774a819124f2",
+      "Name": "Coach Ziad Tawfik",
+      "Username": "admin",
+      "PasswordSalt": "oSVMy3ytFVBgBQ6QruI8LQ==",
+      "PasswordHash": "/T5OShxQ3iFSYhe1dwNF4kVzwQE99vzEjocfC8SYUVY=",
+      "Role": "Admin",
+      "RemainingSessions": 2147483647,
+      "SubscriptionEndUtc": null,
+      "Enabled": true,
+      "Profile": {
+        "Age": null,
+        "Sex": null,
+        "HeightCm": null,
+        "WeightKg": null,
+        "Activity": null,
+        "Goal": null,
+        "TrainingDays": null,
+        "FoodPreferences": null,
+        "AvoidFoods": null,
+        "Notes": null
+      },
+      "NutritionPlan": ""
+    },
+    {
+      "Id": "da6c2396d11a4584abc66b2db9951d7c",
+      "Name": "ibrahim",
+      "Username": "ibrahim12345",
+      "PasswordSalt": "zJHz6d2gpYheHkJrksfCgA==",
+      "PasswordHash": "OeRJ2LrfqmajymI665U7yyJLUNm/wLPHwtlHjk1oH7U=",
+      "Role": "Client",
+      "RemainingSessions": 12,
+      "SubscriptionEndUtc": "2027-02-03T22:00:00Z",
+      "Enabled": true,
+      "Profile": {
+        "Age": 20,
+        "Sex": "\u0630\u0643\u0631",
+        "HeightCm": 188,
+        "WeightKg": 100,
+        "Activity": "",
+        "Goal": "\u062E\u0633\u0627\u0631\u0629 \u062F\u0647\u0648\u0646",
+        "TrainingDays": 5,
+        "FoodPreferences": "",
+        "AvoidFoods": "",
+        "Notes": ""
+      },
+      "NutritionPlan": ""
+    }
+  ],
+  "Videos": [
+    {
+      "Id": "ffd347e13a8d43e78d4cc3623324cbf3",
+      "ClientId": "da6c2396d11a4584abc66b2db9951d7c",
+      "Title": "leg",
+      "Url": "/uploads/da6c2396d11a4584abc66b2db9951d7c/f97217cfadbf46e2a34bc5bae9028d86.mp4"
+    }
+  ]
+}
